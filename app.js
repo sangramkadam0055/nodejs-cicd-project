@@ -2,7 +2,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-  res.send('Hello Sangram CICD 🚀');
+  res.send('Hello Sangram CICD devops 🚀');
 });
 
 app.listen(3000, () => {
